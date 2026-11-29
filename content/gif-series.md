@@ -12,6 +12,8 @@ elk-walking.mp4 | GIF 2: Elk Crossing
 cow-walking.mp4 | GIF 4: Cow Crossing
 ```
 
+GIF 3 was supposed to be a cheetah crossing, but it turns out I accidentally uploaded the cat GIF twice back in 2021, so the cheetah one is lost to time.
+
 ## Reflection
 
 Making GIFs in Photoshop is very tedious and I'm clearly not that great at frame by frame animation. I think the most successful part of this project was the "Cat Crossing" GIF as it actually looks like a cat crossing the road, the others just look kind of off to me. One piece of advice I'd give to anyone else doing this project is to focus more on the animation of the object rather than anything else. The most important part of the GIF is making sure the animation looks smooth, and I didn't do so well on that part.

@@ -16,3 +16,9 @@ paul-typography-notes.webp
 ```image wide
 typetext-safari-paul.webp
 ```
+
+## Type experience
+
+For the typography assignment, a friend and I made a web page all about Comic Sans in Adobe Express.
+
+<a class="button" href="https://new.express.adobe.com/webpage/Zz014wmRPSOIo" target="_blank" rel="noopener">Open our Comic Sans page &#8599;</a>
