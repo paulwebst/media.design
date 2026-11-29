@@ -1,15 +1,20 @@
 ---
-title: "Stylized Self Portrait"
+title: Stylized Self Portrait
 group: other
 order: 3
 cover: self-portrait.webp
-needs_wix_text: true
 ---
-A stylized self portrait in three color versions.
+I wanted to approach this project in a way where I would end up with a timeless self portrait I can use on the contact page of this site. I ended up with what is below, made in Adobe Illustrator. I'm a big fan of Super Nintendo World at Universal Studios, so that's where the funny [?] background came from.
 
-```gallery grid-3
+## Final product
+
+```image small
 self-portrait.webp
+```
+
+## Other iterations
+
+```gallery grid-2
 self-portrait-copy-1.webp
 self-portrait-copy-2.webp
 ```
-

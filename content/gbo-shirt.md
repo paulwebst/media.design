@@ -7,7 +7,9 @@ card_note: OL shirt contest, 2026
 subtitle: Golden Bear Orientation shirt contest, 2026
 summary: Shirt designs I entered in the 2026 Golden Bear Orientation Leader shirt contest.
 ---
-Back in August of 2026, I volunteered to be an Orientation Leader (OL) for UC Berkeley's Golden Bear Orientation (GBO), Berkeley's multi-day welcome program for incoming students. During training, they opened up a design contest for the OL shirt. I submitted 4 versions, and 2 of the designs on the final voting form were mine. A hand-drawn design ended up winning, but I'm still proud of these.
+Back in August of 2026, I volunteered to be an Orientation Leader (OL) for UC Berkeley's Golden Bear Orientation (GBO). GBO is Berkeley's large-scale, multi-day welcome program that introduces thousands of incoming students to campus life. As we were doing training for this all, they opened up a t-shirt design competition where the winning shirt design would be put on one of the shirts that were a part of the OL's uniform.
+
+I submitted 4 versions, and 2 of the 5 designs on the final voting form were mine. A hand-drawn design ended up winning, but I'm still proud of these.
 
 ## My designs
 
@@ -24,9 +26,9 @@ gbo-ol-tshirt-design-original-4.webp | Version 4
 - Flat vector art that fits a 3x3 inch print area
 - No official logos, seals, or Cal Script
 - No bears at all (so no Oski)
-- Campus landmarks allowed, unaltered, with a &trade;
+- Campus landmarks allowed, generally unaltered, with a &trade;, but no covering them up
 
-I looked at official campus org shirts like the Berkeley Met shirt and wanted something colorful that still felt like campus. I built the designs around Sather Gate, the Campanile, and an Orientation Leader walking around with their sign and backpack like we do during GBO.
+My approach behind these designs was that I looked at official campus org shirts like the Berkeley MET shirt and wanted something colorful that still felt like campus. I built it around Sather Gate, the Campanile, and an Orientation Leader walking around with their sign and backpack like we do during GBO. I built the designs myself based on this inspiration in Illustrator.
 
 ## Some mockups
 

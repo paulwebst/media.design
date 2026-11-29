@@ -1,30 +1,33 @@
 ---
-title: "SUHSD Logo Redesign"
+title: "Identity Redesign: Salinas Union High School District"
 group: proud
 order: 7
 cover: tiles/tile-4-suhsd-logo.webp
-needs_wix_text: true
 ---
-A redesign of the Salinas Union High School District logo.
+I took on a redesign of the SUHSD logo to see how I could modernize the district's visual identity. Working within a specific set of provided brand assets, I focused on taking the existing colors and imagery and rearranging them into a cleaner, more contemporary layout. The goal was to create a mark that felt professional and balanced while staying true to the established look of the district.
+
+## Final product
+
+```image medium
+suhsd-logo1.webp
+```
+
+## Original logo
 
 ```image small
-00-suhsd-original.webp | The original logo
+00-suhsd-original.webp
 ```
 
-## My redesign
+## Other iterations
 
-```gallery grid-2
-suhsd-logo1.webp | Full color
-suhsd-logo-2.webp | Gold
-suhsd-logo-b-w.webp | Black and white
-suhsd-logo-monotone.webp | Monotone
+```gallery grid-3
+suhsd-logo-b-w.webp
+suhsd-logo-2.webp
+suhsd-logo-monotone.webp
 ```
-
-## Mockups
 
 ```gallery grid-3
 paper-mockup.webp
-card-mockup1.webp
 tshirt-mockup.webp
+card-mockup1.webp
 ```
-

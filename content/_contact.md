@@ -1,6 +1,12 @@
 ---
 title: Contact
 ---
-The easiest way to reach me is email: **[paulwebster@berkeley.edu](mailto:paulwebster@berkeley.edu)**
+Contact me at **[paulwebster@berkeley.edu](mailto:paulwebster@berkeley.edu)** (I'll respond fastest here)
 
-You can also find me on [LinkedIn](https://www.linkedin.com/in/paul-a-webster/) and [YouTube](https://www.youtube.com/diamonddepthyt). My code projects live on [my other site](https://paulwebst.github.io).
+or **[webster.a.paul@gmail.com](mailto:webster.a.paul@gmail.com)**
+
+You may also message me on LinkedIn at [linkedin.com/in/paul-a-webster](https://www.linkedin.com/in/paul-a-webster/).
+
+```image small
+stylized-self-portrait/self-portrait.webp
+```

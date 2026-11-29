@@ -5,7 +5,7 @@ order: 5
 cover: tiles/tile-5-photography.webp
 summary: Photos I've taken around Berkeley, all on my Galaxy S24.
 ---
-Photography is one of my many little hobbies, and I care a lot about shot composition. I always shoot with the grid on. Everything here was taken on my Galaxy S24.
+Photography is one of my many little hobbies. I'm very passionate about pretty shot composition. I always shoot with the grid on. Everything here was taken on my Galaxy S24.
 
 ```gallery masonry
 01-macintosh-plus-2026-11-23.webp | Macintosh Plus | November 2026

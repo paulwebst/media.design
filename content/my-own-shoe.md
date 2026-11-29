@@ -1,23 +1,28 @@
 ---
-title: "My Own Shoe"
+title: "Concept Design: Maximalist Footwear"
 group: other
 order: 4
 cover_fit: contain
 cover: unreal-giraffe-shoe.webp
-needs_wix_text: true
 ---
-Designing my own shoe and a wordmark for the shoe company.
+I wanted to see how far I could push a footwear concept by leaning into a completely maximalist and over-the-top aesthetic. Using a standard sneaker silhouette as the base, I focused on creating the most visually loud and "ridiculous" theme possible rather than a traditional product design. It was a fun exercise in experimental styling and seeing how much detail I could pack into a single piece of apparel.
 
-```image medium
-25-unusual-shoes.webp | Inspiration
+## Final product
+
+```image wide
+unreal-giraffe-shoe.webp
 ```
 
-```gallery grid-2
-simple-giraffe-shoe.webp | Simple version
-unreal-giraffe-shoe.webp | Final version
+If it isn't obvious, this shoe is themed after a giraffe. I call it the "Shoeraffe." I took the real life textures of a giraffe and filled it in. These shoes are not very everyday shoes, they're very goofy occasion shoes. Something you'd wear to show off and be like, "look what I got!" The shoe is so long that the end of it goes off screen... At the very least, you won't stub your toe!
+
+## Simpler iteration
+
+```image wide
+simple-giraffe-shoe.webp
 ```
+
+## Reference image
 
 ```image small
-wordmark-shoe-company.webp | Wordmark
+25-unusual-shoes.webp
 ```
-

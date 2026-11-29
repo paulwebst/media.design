@@ -1,18 +1,33 @@
 ---
-title: "Misc. Posters"
+title: Miscellaneous Posters
 group: proud
 order: 13
 cover: tiles/tile-6-movie-poster.webp
-needs_wix_text: true
 ---
-A mix of posters: redesigns, spoofs, and posters for a cause.
+Posters are my favorite part of graphic design! I enjoy messing around and trying to create a poster I could see hung up on a wall, posted on social media, or in a movie theater.
 
-```gallery masonry
-paul-ready-player-one-poster-redesign.webp | Ready Player One redesign
-paul-max-keeble-spoof.webp | Max Keeble spoof
-the-shining-spoof.webp | The Shining spoof
-comp-sci-poster-1.webp | Intro to Computer Science
-paul-red-poster-for-a-cause-digital-lit.webp | Poster for a cause: Digital Literacy
-poster-for-a-cause-digital-literacy.webp | Poster for a cause: Digital Literacy (alternate)
+## Movie poster redesign: Ready Player One
+
+```image medium
+paul-ready-player-one-poster-redesign.webp
 ```
 
+## Poster for a cause: Digital Literacy & Access to Technology
+
+```gallery grid-2
+poster-for-a-cause-digital-literacy.webp
+paul-red-poster-for-a-cause-digital-lit.webp | Variation
+```
+
+## Movie poster spoofs
+
+```gallery grid-2
+paul-max-keeble-spoof.webp
+the-shining-spoof.webp
+```
+
+## CTE class: Intro to Computer Science poster
+
+```image medium
+comp-sci-poster-1.webp
+```

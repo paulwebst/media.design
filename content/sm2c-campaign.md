@@ -7,13 +7,17 @@ card_note: 2nd place, F4I SM2C 2025
 subtitle: '<a href="https://foundation4innovation.awardsplatform.com/gallery/KOrraOdG/VgeonQJN" target="_blank" rel="noopener">2nd Place</a>, Foundation4Innovation SM2C Marketing Challenge, 2025'
 summary: A 12-month marketing campaign for Santa Cruz Community Credit Union's FlexFund savings account.
 ---
-My teammate and I built a 12-month marketing campaign for Santa Cruz Community Credit Union's new FlexFund savings account, and it placed 2nd in Foundation4Innovation's SM2C marketing challenge. I wrote the slogan "Flex your future, Fund your dreams," designed the trifold brochure and campaign poster, shot and edited our commercial and Reel, and gave most of our pitch. We co-designed the logo, which started out sporty and ended up a lot cleaner, and split the 12 months of Instagram posts between us. Everything below comes from our final submission and my old working files.
+My teammate and I built a 12-month marketing campaign for Santa Cruz Community Credit Union's new FlexFund savings account, and it placed 2nd in Foundation4Innovation's SM2C marketing challenge. I wrote the slogan "Flex your future, Fund your dreams," designed the trifold brochure and campaign poster, shot and edited our commercial and Reel, and gave most of our pitch. We co-designed the logo, which started out sporty and ended up a lot cleaner, and split the 12 months of social media posts between us. Everything below comes from our final submission and my old working files to show some of the development.
+
+## Final wordmark logo
 
 ```image medium
-01-flexfund-final-logo-edited.webp | The final wordmark.
+01-flexfund-final-logo-edited.webp
 ```
 
-## Logo and branding
+P.S. A short design note: the thought behind the x with an orange circle is to mimic the tip of a flower and match Santa Cruz Community Credit Union's main logo.
+
+## Branding and development
 
 ```image wide
 02-flexfund-logo-drafts-to-final-edited.webp | We started with a sporty, flexing look and simplified it down to the final mark.
@@ -32,7 +36,9 @@ My teammate and I built a 12-month marketing campaign for Santa Cruz Community C
 06-brochure-inside.webp | Trifold Brochure (inside) | Why FlexFund, how to open an account, and the special offer.
 ```
 
-## 12 months of Instagram posts
+Pictured above are the prints made for the competition: a campaign poster, sweepstakes flyer, and trifold brochure (inside and outside). My partner and I brainstormed these together and I designed the backgrounds and layouts, while my partner helped with the wording, information, and QR code.
+
+## 12 months of social media posts
 
 ```image wide
 11-social-posts-jan-to-dec.webp | One post for every month, each tied to something happening that time of year and each with a QR code to sign up.
@@ -47,12 +53,12 @@ My teammate and I built a 12-month marketing campaign for Santa Cruz Community C
 ## Commercial
 
 ```video
-flexfund-commercial.mp4 | A 1-minute commercial I shot and edited, with a friend helping out on camera.
+flexfund-commercial.mp4 | A 1-minute commercial I wrote, shot on my old Galaxy A52, and edited on CapCut Desktop, with a few friends helping out as actors. My partner and I did the camerawork. It's very rough because of this project being done during school hours.
 ```
 
 ## Full pitch deck
 
-Scroll or click through all 31 slides from our final presentation.
+Scroll sideways or click a slide to flip through all 31 from our final presentation.
 
 ```gallery strip
 slide-01.webp
@@ -91,9 +97,9 @@ slide-31.webp
 ## Recognition
 
 ```image small
-08-sm2c-certificate.webp | My Social Media and Marketing Certification of Mastery from Foundation4Innovation, given to the top 3 teams in the 2024-25 SM2C challenge.
+08-sm2c-certificate.webp | A scan of the certificate I received for getting 2nd place in the 2024-25 SM2C Marketing Challenge. Only those who placed third or higher received this.
 ```
 
-Our full entry, including the pitch video, is still up on F4I's public gallery.
+Our full entry, including the pitch video, is still up on F4I's public gallery:
 
 <a class="button" href="https://foundation4innovation.awardsplatform.com/gallery/KOrraOdG/VgeonQJN" target="_blank" rel="noopener">See our full entry on F4I &#8599;</a>

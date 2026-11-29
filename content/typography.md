@@ -1,18 +1,18 @@
 ---
-title: "Typography Work"
+title: "Graphic Design: Typography"
 group: other
 order: 2
 cover_fit: contain
 cover: paul-typography-notes.webp
-needs_wix_text: true
 ---
-Typography notes and a type-based piece.
+## Notes
 
 ```image medium
-paul-typography-notes.webp | Typography notes
+paul-typography-notes.webp
 ```
+
+## Type/text safari
 
 ```image wide
 typetext-safari-paul.webp
 ```
-

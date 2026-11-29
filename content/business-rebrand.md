@@ -1,33 +1,38 @@
 ---
-title: "Business Rebrand: Intel"
+title: "Rethinking Design: Business Rebrand"
 group: proud
 order: 4
 cover: 09-core-i7-redesign.webp
-needs_wix_text: true
 ---
-A rebrand concept for Intel. I looked at how Intel's logo and Intel Inside badges have changed over the years, then designed my own take on the wordmark and the Core badge.
+## Logos
+
+The Intel logo is very iconic within the tech industry. They're THE processor creator, going back to the late '60s. Their logo has evolved over the years, becoming more soulless and corporate looking. What I imagine Intel as is more playful and sci-fi looking, a mix of their old logo, their current one, and some sci-fi aesthetic. So that's what I ended up designing. The Intel blue colors are iconic, so I didn't change that. Rather, I just made their stuff look less corporate and soulless, because their current logo is very sad looking.
+
+The new logo is an ambigram! I wanted to make it look very sci-fi in nature while also keeping to the original look and being eye-catching. Below are the original logos used for inspiration, and next to them is my own redesign. It's not the prettiest, but that is purposeful.
+
+```gallery grid-2
+08-intel-ambigram.webp | My redesign
+03-intel-logo-history.webp | The original Intel logos throughout the years that I took inspiration from.
+```
 
 ```gallery grid-3
-01-intel-original-logo.webp | Original logo
-02-intel-2006-logo.webp | 2006 logo
-03-intel-logo-history.webp | Logo history
-04-intel-inside-history.webp | Intel Inside badges over the years
-05-core-i7-original.webp | Core i7 badge
-06-core-i5-original.webp | Core i5 badge
+01-intel-original-logo.webp
+02-intel-2006-logo.webp
+07-new-intel-logo.webp
 ```
 
-## My redesign
+I also redesigned the current Intel i7 sticker because it was on my laptop. The sticker is where the Intel logo is seen the most out in the wild, as it's on every computer and laptop built with Intel. I quite like the colors of it, but I wanted to change the font. Below is the original, and next to it is my new one.
 
 ```gallery grid-2
-07-new-intel-logo.webp | New wordmark
-08-intel-ambigram.webp | Wordmark (alternate)
-09-core-i7-redesign.webp | Core i7 badge redesign
+05-core-i7-original.webp | Original
+09-core-i7-redesign.webp | My redesign
 ```
 
-## Mockups
+The typeface is very hand-written, almost marker like. It's bold to be more easily visible, and the spacing of the characters is small so that it is compact and shrinkable for other applications.
+
+## In the real world
 
 ```gallery grid-2
-10-intel-hq-mockup.webp | On the building
-11-laptop-sticker-mockup.webp | As a laptop sticker
+10-intel-hq-mockup.webp
+11-laptop-sticker-mockup.webp
 ```
-

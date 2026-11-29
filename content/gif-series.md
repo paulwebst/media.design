@@ -1,15 +1,17 @@
 ---
-title: "GIF Series"
+title: GIF Series
 group: other
 order: 8
 cover: cover.webp
-needs_wix_text: true
 ---
-A short series of animated GIFs.
+For this project, I made a series of four GIFs using Photoshop layers. I chose to make them all using Eadweard Muybridge's pictures, the forefather of film. He basically did something similar to how I built these GIFs in Photoshop: he played a bunch of photos in rapid succession and played them frame by frame. So I took all his original photos and masked them onto the background (one photo for each layer), and used Photoshop's tools to make animated GIFs by playing each layer in rapid succession, hiding the previous layer when the next layer appears.
 
 ```loop
-cat-crossing-the-road.mp4 | Cat crossing the road
-cow-walking.mp4 | Cow walking
-elk-walking.mp4 | Elk walking
+cat-crossing-the-road.mp4 | GIF 1: Cat Crossing
+elk-walking.mp4 | GIF 2: Elk Crossing
+cow-walking.mp4 | GIF 4: Cow Crossing
 ```
 
+## Reflection
+
+Making GIFs in Photoshop is very tedious and I'm clearly not that great at frame by frame animation. I think the most successful part of this project was the "Cat Crossing" GIF as it actually looks like a cat crossing the road, the others just look kind of off to me. One piece of advice I'd give to anyone else doing this project is to focus more on the animation of the object rather than anything else. The most important part of the GIF is making sure the animation looks smooth, and I didn't do so well on that part.

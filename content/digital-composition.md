@@ -1,25 +1,36 @@
 ---
-title: "Digital Composition Series"
+title: Digital Composition Series
 group: proud
 order: 6
 cover: tiles/tile-5-digital-composition.webp
-needs_wix_text: true
 ---
-Photo composites and edits, including Multiplicity, where I shot myself six times in one room and blended the shots together.
+This series focuses on three distinct concepts in digital manipulation: Multiplicity, Tiny World, and Black & White composition. Using Photoshop as my primary tool, I wanted to explore different ways to warp reality and play with scale. Each piece serves as an experiment in layering and photo-compositing to create visuals that are as technical as they are surreal.
+
+## Multiplicity
 
 ```image wide
-multiplicity-me.webp | Multiplicity
+multiplicity-me.webp
 ```
 
+So the theme for this is "days of the week watching TV." All of the mes are watching something very interesting on the TV together: the audience! You'll notice one of them is sleepy; that's the me on a Friday. The middle one with the jacket on is the me on a Monday. The one on the left side of the couch leaning is me on a Thursday. The one at the bottom middle is me on a Tuesday. To the far left is me on a Wednesday, and to the far left, slightly out of frame, is the me on a Saturday. "Where is Sunday?" you may ask. Well, on Sunday, I'm non-existent LOL. The process for this was rather simple: I took multiple photos of myself in different positions in front of my camera, making sure the camera's position did not move. Then I went into Photoshop and erased every part of the photo except the area with the subject, with one of the photos being the background.
+
+## Tiny World, Big Me
+
 ```image wide
-tiny-world-big-me-doing-classwork.webp | Tiny World, Big Me (doing classwork)
+tiny-world-big-me-doing-classwork.webp
 ```
+
+This one's theme was "doing classwork the hard way." The little me runs all over the trackpad to move the mouse, and you can see I have Google Classroom open in the background. The process for making this one was rather simple. I took two photos, making sure to try my best to match the camera perspective on both. For the little me, I needed to make him blend into the background better, and I did so by giving him a shadow by duplicating him, changing the duplicate's transparency, overlaying it with black, and transforming the shadow to be behind me.
+
+## Black and White
+
+This one's theme was "exploration." It's a bunch of pictures from my travels, edited to be more old-school black and white. I actually think they turned out very good! I used Photoshop to alter the saturation, colors, and contrast of these photos. Took a bit to get the style best fit for each photo. These are some of my favorite pics from my travels!
 
 ```gallery masonry
-alcatraz-1.webp
-alcatraz-2.webp
-alcatraz-3.webp
-alcatraz-4.webp
+alcatraz-4.webp | Alcatraz
+alcatraz-1.webp | Alcatraz
+alcatraz-2.webp | Alcatraz
+alcatraz-3.webp | Alcatraz
 steamboat-1.webp
 steamboat-2.webp
 midway-1.webp
@@ -27,4 +38,3 @@ zoo1.webp
 zoo2.webp
 final-pic.webp
 ```
-
