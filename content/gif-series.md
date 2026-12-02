@@ -1,5 +1,6 @@
 ---
 title: GIF Series
+nav: GIF Series
 group: other
 order: 8
 cover: cover.webp

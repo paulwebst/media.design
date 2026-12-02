@@ -1,5 +1,6 @@
 ---
 title: "Typography: Personal Handwriting Font"
+nav: Handwriting Font
 group: proud
 order: 10
 cover: tiles/tile-2-custom-font.webp

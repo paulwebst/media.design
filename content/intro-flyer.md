@@ -1,5 +1,6 @@
 ---
 title: "About Me: A Flyer"
+nav: About Me Flyer
 group: proud
 order: 2
 cover: tiles/tile-2-intro-flyer.webp

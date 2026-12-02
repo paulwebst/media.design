@@ -1,5 +1,6 @@
 ---
 title: "Graphic Design: Typography"
+nav: Typography
 group: other
 order: 2
 cover_fit: contain

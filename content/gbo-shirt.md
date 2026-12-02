@@ -1,5 +1,6 @@
 ---
 title: Golden Bear Orientation Leader Shirt Design Contest
+nav: GBO Shirt
 group: proud
 order: 3
 cover: tiles/tile-3-gbo-shirt.webp

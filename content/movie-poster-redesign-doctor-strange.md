@@ -1,5 +1,6 @@
 ---
 title: "Alternative Poster: Multiverse of Madness"
+nav: Doctor Strange Poster
 group: proud
 order: 9
 cover: doctor-strange-horror-poster.webp

@@ -1,5 +1,6 @@
 ---
 title: Hobby Photography
+nav: Photography
 group: proud
 order: 5
 cover: tiles/tile-5-photography.webp

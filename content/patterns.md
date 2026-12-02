@@ -1,5 +1,6 @@
 ---
 title: Patterns
+nav: Patterns
 group: other
 order: 7
 cover: flowingpattern.webp

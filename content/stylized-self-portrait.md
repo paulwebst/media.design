@@ -1,5 +1,6 @@
 ---
 title: Stylized Self Portrait
+nav: Self Portrait
 group: other
 order: 3
 cover: self-portrait.webp

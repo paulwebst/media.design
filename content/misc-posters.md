@@ -1,5 +1,6 @@
 ---
 title: Miscellaneous Posters
+nav: Posters
 group: proud
 order: 13
 cover: tiles/tile-6-movie-poster.webp

@@ -1,7 +1,8 @@
 ---
 title: Short Film Branding & Teaser
-group: proud
-order: 11
+nav: Short Film Teaser
+group: other
+order: 0
 cover: looped-movie-poster.webp
 ---
 I developed a cohesive visual identity and teaser for a horror-themed time loop concept. This project involved producing a moodboard for the visual direction, a high-contrast movie poster, and a teaser trailer. Working within a single-room setting, I leaned into atmospheric lighting and tight editing to build tension and sell the film's psychological premise.

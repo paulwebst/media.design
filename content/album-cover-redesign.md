@@ -1,5 +1,6 @@
 ---
 title: "Judged by its Cover: Album Cover Redesign"
+nav: Album Cover
 group: other
 order: 1
 cover: album-cover-bones-in-the-ocean-tlj.webp

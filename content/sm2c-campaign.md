@@ -1,5 +1,6 @@
 ---
 title: "Social Media & Marketing Campaign: FlexFund"
+nav: FlexFund Campaign
 group: proud
 order: 1
 cover: tiles/tile-1-sm2c-flexfund.webp

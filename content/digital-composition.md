@@ -1,5 +1,6 @@
 ---
 title: Digital Composition Series
+nav: Digital Composition
 group: proud
 order: 6
 cover: tiles/tile-5-digital-composition.webp

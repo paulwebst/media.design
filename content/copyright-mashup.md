@@ -1,5 +1,6 @@
 ---
 title: "Copyright Mashup: Parody Project"
+nav: Parody Mashup
 group: other
 order: 6
 cover: monalisawithavrheadset.webp

@@ -1,5 +1,6 @@
 ---
 title: "Rethinking Design: Business Rebrand"
+nav: Business Rebrand
 group: proud
 order: 4
 cover: 09-core-i7-redesign.webp

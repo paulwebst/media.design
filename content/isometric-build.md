@@ -1,5 +1,6 @@
 ---
 title: "Digital Art: Isometric Build"
+nav: Isometric Build
 group: proud
 order: 14
 cover_fit: contain

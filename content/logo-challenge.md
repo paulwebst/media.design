@@ -1,5 +1,6 @@
 ---
 title: "Identity Exploration: The Logo Challenge"
+nav: Logo Challenge
 group: proud
 order: 8
 cover_fit: contain

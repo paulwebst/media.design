@@ -1,5 +1,6 @@
 ---
 title: "Genre Reimagining: Spider-Man No Way Home"
+nav: Spider-Man Poster
 group: proud
 order: 12
 cover: spiderman-romantic-version-poster.webp

@@ -1,5 +1,6 @@
 ---
 title: The Seven Elements of Art
+nav: Elements of Art
 group: other
 order: 5
 cover: finishedlandscape1.webp

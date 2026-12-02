@@ -1,5 +1,6 @@
 ---
 title: "Identity Redesign: Salinas Union High School District"
+nav: SUHSD Logo
 group: proud
 order: 7
 cover: tiles/tile-4-suhsd-logo.webp

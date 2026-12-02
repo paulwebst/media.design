@@ -73,8 +73,11 @@ def media_tag(src, prefix, alt="", cls="", lazy=True):
 # ```loop
 # folder/file.mp4 | Caption     (autoplaying muted loop, for GIF-style clips)
 # ```
+# ```youtube                  (or: youtube shorts  for vertical Shorts)
+# VIDEO_ID | Title | Description
+# ```
 
-BLOCK = re.compile(r"```(gallery|image|video|loop)([^\n]*)\n(.*?)```", re.S)
+BLOCK = re.compile(r"```(gallery|image|video|loop|youtube)([^\n]*)\n(.*?)```", re.S)
 
 
 def render_blocks(text, prefix, slug):
@@ -106,6 +109,23 @@ def render_blocks(text, prefix, slug):
             for src, cap, _ in rows(body):
                 c = f"<figcaption>{esc(cap)}</figcaption>" if cap else ""
                 out += f'<figure class="single {esc(size)}">{media_tag(src, prefix, cap, "zoom")}{c}</figure>'
+        elif kind == "youtube":
+            items = []
+            for line in body.strip().splitlines():
+                if not line.strip():
+                    continue
+                parts = [p.strip() for p in line.split("|")] + ["", ""]
+                vid, title, desc = parts[0], parts[1], parts[2]
+                cap = ""
+                if title or desc:
+                    cap = "<figcaption>" + (f"<b>{esc(title)}</b>" if title else "") + \
+                          (f"<span>{esc(desc)}</span>" if desc else "") + "</figcaption>"
+                frame = (f'<div class="yt-frame"><iframe src="https://www.youtube-nocookie.com/embed/{esc(vid)}" '
+                         f'title="{esc(title or "YouTube video")}" loading="lazy" '
+                         'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+                         'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>')
+                items.append(f"<figure>{frame}{cap}</figure>")
+            out = f'<div class="yt-grid {esc(opts)}">' + "".join(items) + "</div>"
         elif kind in ("video", "loop"):
             for src, cap, _ in rows(body):
                 url = f"{prefix}images/{src}"
@@ -131,10 +151,15 @@ def render_blocks(text, prefix, slug):
 
 # ---------- page shell ----------
 
+def nav_label(p):
+    """Short name for menus and prev/next links (set with `nav:` in a page's top part)."""
+    return p.get("nav") or p["title"]
+
+
 def nav(prefix, projects, current=""):
     def group(name, label):
         links = "".join(
-            f'<li><a href="{prefix}{p["slug"]}/"{" aria-current=page" if p["slug"] == current else ""}>{esc(p["title"])}</a></li>'
+            f'<li><a href="{prefix}{p["slug"]}/"{" aria-current=page" if p["slug"] == current else ""}>{esc(nav_label(p))}</a></li>'
             for p in projects if p.get("group") == name)
         return f'<details class="menu"><summary>{label}</summary><ul>{links}</ul></details>'
 
@@ -146,7 +171,7 @@ def nav(prefix, projects, current=""):
   </a>
   <nav>
     {group("proud", "Work I'm Proud Of")}
-    {group("other", "Other Work")}
+    {group("other", "Archive")}
     <a href="{prefix}contact/">Contact</a>
     <a class="codelink" href="{esc(SITE["code_site"])}">Code &#8599;</a>
   </nav>
@@ -232,7 +257,7 @@ def build_home(projects):
 <section class="wrap">
   <h2 class="section-title">Work I'm Proud Of</h2>
   <div class="cards">{grid1}</div>
-  <h2 class="section-title small">Other Work <span>(older class projects)</span></h2>
+  <h2 class="section-title small">Archive <span>(older class projects)</span></h2>
   <div class="cards small">{grid2}</div>
 </section>"""
     write("index.html", shell("", hero + about + work, prefix, projects))
@@ -246,11 +271,11 @@ def build_project(p, projects, order):
     sub = f'<p class="subtitle">{p["subtitle"]}</p>' if p.get("subtitle") else ""
     pager = '<nav class="pager">'
     if prev_p:
-        pager += f'<a href="{prefix}{prev_p["slug"]}/">&larr; {esc(prev_p["title"])}</a>'
+        pager += f'<a href="{prefix}{prev_p["slug"]}/">&larr; {esc(nav_label(prev_p))}</a>'
     else:
         pager += "<span></span>"
     if next_p:
-        pager += f'<a href="{prefix}{next_p["slug"]}/">{esc(next_p["title"])} &rarr;</a>'
+        pager += f'<a href="{prefix}{next_p["slug"]}/">{esc(nav_label(next_p))} &rarr;</a>'
     pager += "</nav>"
     body = f"""
 <article class="project wrap">

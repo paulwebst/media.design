@@ -1,5 +1,6 @@
 ---
 title: "Concept Design: Maximalist Footwear"
+nav: Shoe Design
 group: other
 order: 4
 cover_fit: contain

@@ -30,7 +30,8 @@ Every time you change something here on GitHub, the site rebuilds and goes live 
 ```
 ---
 title: My New Project
-group: proud          # "proud" = Work I'm Proud Of, "other" = Other Work
+group: proud          # "proud" = Work I'm Proud Of, "other" = Archive
+nav: My Project       # optional short name for the menus
 order: 3              # position in its list (smaller = earlier)
 cover: my-cover.webp  # the image used on the home page card
 subtitle: Class project, 2027   # optional little yellow tag under the title
@@ -51,6 +52,14 @@ photo-2.webp | Title | Description
 
 ```video
 my-video.mp4 | Caption
+```
+````
+
+YouTube videos (use the ID from the video link, add `shorts` for vertical Shorts):
+
+````
+```youtube
+VIDEO_ID | Title | Description
 ```
 ````
 
