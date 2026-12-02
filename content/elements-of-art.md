@@ -4,6 +4,7 @@ nav: Elements of Art
 group: other
 order: 12
 cover: finishedlandscape1.webp
+summary: "Digital Art class projects on the elements of art: lines, color, shape, a one-hue landscape painting, and more."
 ---
 ## Line: expressive lines
 
@@ -29,7 +30,7 @@ geoportrait.webp
 shapeferb.webp
 ```
 
-Don't be fooled, what you see above WAS made by me. It is a vectorized trace of the character Ferb from Phineas and Ferb, made using the pen tool in Adobe Illustrator.
+Don't be fooled, what you see above WAS made by me. It is a vectorized trace of the character Ferb from Phineas and Ferb (the character isn't mine, obviously), made using the pen tool in Adobe Illustrator.
 
 ## Monochromatic landscape painting
 
@@ -45,4 +46,4 @@ I had the most fun with this one while trying to draw it in Photoshop. Basically
 isometric-build/isometricbuilding-2.webp
 ```
 
-This project is another one of my favorites so far. In this, I used an isometric grid to make three-dimensional shapes in a two-dimensional space. An isometric grid is a slanted grid artists use to draw three-dimensional objects in two-dimensional spaces. I built a computer setup that somewhat mirrors that of my own. Most people when doing this try to build houses/buildings/rooms, but I wanted to attempt to make multiple objects, so I took the chance and built this computer setup. Through this project, I learned how to properly use an isometric grid and how to shade objects to make them look more 3D.
+Another one of my favorites. It has [its own page](../isometric-build/) with more about how I made it.

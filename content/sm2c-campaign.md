@@ -6,7 +6,7 @@ order: 1
 cover: tiles/tile-1-sm2c-flexfund.webp
 card_note: 2nd place, F4I SM2C 2025
 subtitle: '<a href="https://foundation4innovation.awardsplatform.com/gallery/KOrraOdG/VgeonQJN" target="_blank" rel="noopener">2nd Place</a>, Foundation4Innovation SM2C Marketing Challenge, 2025'
-summary: A 12-month marketing campaign for Santa Cruz Community Credit Union's FlexFund savings account.
+summary: "A 12-month marketing campaign for Santa Cruz Community Credit Union's FlexFund savings account."
 ---
 My teammate and I built a 12-month marketing campaign for Santa Cruz Community Credit Union's new FlexFund savings account, and it placed 2nd in Foundation4Innovation's SM2C marketing challenge. I wrote the slogan "Flex your future, Fund your dreams," designed the trifold brochure and campaign poster, shot and edited our commercial and Reel, and gave most of our pitch. We co-designed the logo, which started out sporty and ended up a lot cleaner, and split the 12 months of social media posts between us. Everything below comes from our final submission and my old working files to show some of the development.
 

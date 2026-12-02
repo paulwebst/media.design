@@ -4,8 +4,9 @@ nav: Digital Composition
 group: other
 order: 2
 cover: tiles/tile-5-digital-composition.webp
+summary: "Three Photoshop projects: me in one photo six times, a tiny me running around my laptop, and black and white travel photos."
 ---
-This series focuses on three distinct concepts in digital manipulation: Multiplicity, Tiny World, and Black & White composition. Using Photoshop as my primary tool, I wanted to explore different ways to warp reality and play with scale. Each piece serves as an experiment in layering and photo-compositing to create visuals that are as technical as they are surreal.
+Three Photoshop projects from my Digital Art class, each with its own prompt: Multiplicity (put yourself in one photo multiple times), Tiny World (play with scale), and Black & White. All of them are about the same skill really, which is cutting things out of photos and blending them back in so you can't tell.
 
 ## Multiplicity
 
@@ -13,7 +14,7 @@ This series focuses on three distinct concepts in digital manipulation: Multipli
 multiplicity-me.webp
 ```
 
-So the theme for this is "days of the week watching TV." All of the mes are watching something very interesting on the TV together: the audience! You'll notice one of them is sleepy; that's the me on a Friday. The middle one with the jacket on is the me on a Monday. The one on the left side of the couch leaning is me on a Thursday. The one at the bottom middle is me on a Tuesday. To the far left is me on a Wednesday, and to the far left, slightly out of frame, is the me on a Saturday. "Where is Sunday?" you may ask. Well, on Sunday, I'm non-existent LOL. The process for this was rather simple: I took multiple photos of myself in different positions in front of my camera, making sure the camera's position did not move. Then I went into Photoshop and erased every part of the photo except the area with the subject, with one of the photos being the background.
+So the theme for this is "days of the week watching TV." All of the mes are watching something very interesting on the TV together: the audience! You'll notice one of them is sleepy; that's the me on a Friday. The middle one with the jacket on is the me on a Monday. The one on the left side of the couch leaning is me on a Thursday. The one at the bottom middle is me on a Tuesday. To the far left is me on a Wednesday, and to the far right, slightly out of frame, is the me on a Saturday. "Where is Sunday?" you may ask. Well, on Sunday, I'm non-existent LOL. The process for this was rather simple: I took multiple photos of myself in different positions in front of my camera, making sure the camera's position did not move. Then I went into Photoshop and erased every part of the photo except the area with the subject, with one of the photos being the background.
 
 ## Tiny World, Big Me
 

@@ -4,8 +4,9 @@ nav: Handwriting Font
 group: other
 order: 6
 cover: tiles/tile-2-custom-font.webp
+summary: "A font made from my own handwriting, all caps, that I use in my own projects."
 ---
-I decided to build a custom typeface based entirely on my own handwriting for this passion project. I wanted a personal font I could use across my different projects to give them a unique and consistent look that is specific to me. It was a great way to dive into the technical side of typography and create a digital asset that I can actually use in my everyday work.
+I turned my own handwriting into a real font I can type with. I wanted something that's mine, so anything I make with it automatically looks like me.
 
 ## Final product
 
@@ -13,6 +14,8 @@ I decided to build a custom typeface based entirely on my own handwriting for th
 font-showcase.webp
 ```
 
-## Application & use cases
+## How I use it
 
-Very happy with how this turned out! This typeface has quickly become a staple in my creative workflow. Because it is a direct digitalization of my own handwriting, it gives my content a distinct and personal visual identity that standard fonts can't replicate. The bold, marker-style aesthetic works especially well for high-impact graphics like video thumbnails and atmospheric horror content. I intentionally designed it as an all-caps font to lean into a cleaner, more deliberate look that maintains legibility even in fast-paced video edits. It has been a massive asset in bridging the gap between my graphic design work and my video production.
+It's all caps on purpose. My handwriting is pretty much all caps anyway, and it stays readable when it's small or moving fast in a video. It's thick and marker-like, so it works best for short punchy stuff like titles and taglines, not paragraphs. You can see it in action as the tagline on my [LOOPED poster](../short-film-poster-teaser/).
+
+Very happy with how this turned out! The showcase above has a few mockups (a cocktail night sign, a sale tag, a headline) to show it working in different places.

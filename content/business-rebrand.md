@@ -4,12 +4,13 @@ nav: Business Rebrand
 group: proud
 order: 4
 cover: 09-core-i7-redesign.webp
+summary: "A playful, sci-fi Intel rebrand: an ambigram logo that reads the same upside down, plus a new Core i7 sticker."
 ---
 ## Logos
 
-The Intel logo is very iconic within the tech industry. They're THE processor creator, going back to the late '60s. Their logo has evolved over the years, becoming more soulless and corporate looking. What I imagine Intel as is more playful and sci-fi looking, a mix of their old logo, their current one, and some sci-fi aesthetic. So that's what I ended up designing. The Intel blue colors are iconic, so I didn't change that. Rather, I just made their stuff look less corporate and soulless, because their current logo is very sad looking.
+The Intel logo is very iconic within the tech industry. They're THE processor creator, going back to the late '60s. Their logo has evolved over the years, getting more plain and corporate looking each time. What I imagine Intel as is more playful and sci-fi looking, a mix of their old logo, their current one, and some sci-fi aesthetic. So that's what I ended up designing. The Intel blue colors are iconic, so I didn't change that. Rather, I just made their stuff look less corporate, because their current logo is very sad looking.
 
-The new logo is an ambigram! I wanted to make it look very sci-fi in nature while also keeping to the original look and being eye-catching. Below are the original logos used for inspiration, and next to them is my own redesign. It's not the prettiest, but that is purposeful.
+The new logo is an ambigram! It reads "intel" right side up AND upside down. I wanted to make it look very sci-fi in nature while also keeping to the original look and being eye-catching. The rough, hand-drawn edges are on purpose. The whole point was to get away from the clean, perfect corporate look, so I wanted it to feel like a person drew it. Below are the original logos used for inspiration, and next to them is my own redesign.
 
 ```gallery grid-2
 08-intel-ambigram.webp | My redesign

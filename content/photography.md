@@ -4,7 +4,7 @@ nav: Photography
 group: proud
 order: 5
 cover: tiles/tile-5-photography.webp
-summary: Photos I've taken around Berkeley, all on my Galaxy S24.
+summary: "Photos I've taken around Berkeley, all on my Galaxy S24."
 ---
 Photography is one of my many little hobbies. I'm very passionate about pretty shot composition. I always shoot with the grid on. Everything here was taken on my Galaxy S24.
 

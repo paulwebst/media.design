@@ -4,6 +4,7 @@ nav: Album Cover
 group: other
 order: 8
 cover: album-cover-bones-in-the-ocean-tlj.webp
+summary: "A redesign of the album cover for Bones In The Ocean by The Longest Johns."
 ---
 ```gallery grid-2
 album-cover-bones-in-the-ocean-tlj.webp | My redesign

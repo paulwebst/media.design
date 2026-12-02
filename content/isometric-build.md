@@ -5,8 +5,9 @@ group: other
 order: 7
 cover_fit: contain
 cover: isometricbuilding-2.webp
+summary: "A computer setup drawn on an isometric grid, based on my own desk."
 ---
-This is also seen in my [Elements of Art](../elements-of-art/) page, however, I wanted to share it here too because I am proud of how it turned out.
+This was part of my [Elements of Art](../elements-of-art/) projects in Digital Art, but I'm proud enough of it that it gets its own page.
 
 ```image medium
 isometricbuilding-2.webp

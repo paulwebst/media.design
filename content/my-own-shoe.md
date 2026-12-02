@@ -5,8 +5,9 @@ group: other
 order: 11
 cover_fit: contain
 cover: unreal-giraffe-shoe.webp
+summary: "The Shoeraffe: an over the top, giraffe themed shoe concept."
 ---
-I wanted to see how far I could push a footwear concept by leaning into a completely maximalist and over-the-top aesthetic. Using a standard sneaker silhouette as the base, I focused on creating the most visually loud and "ridiculous" theme possible rather than a traditional product design. It was a fun exercise in experimental styling and seeing how much detail I could pack into a single piece of apparel.
+The prompt here was to design your own shoe, and the reference we were given was a list of really unusual shoes. So instead of a normal sneaker, I went as over the top as I could.
 
 ## Final product
 
@@ -25,5 +26,5 @@ simple-giraffe-shoe.webp
 ## Reference image
 
 ```image small
-25-unusual-shoes.webp
+25-unusual-shoes.webp | The reference we were given. Not mine.
 ```

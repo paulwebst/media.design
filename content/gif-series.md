@@ -4,6 +4,7 @@ nav: GIF Series
 group: other
 order: 15
 cover: cover.webp
+summary: "Animated GIFs made in Photoshop from Eadweard Muybridge's motion photos."
 ---
 For this project, I made a series of four GIFs using Photoshop layers. I chose to make them all using Eadweard Muybridge's pictures, the forefather of film. He basically did something similar to how I built these GIFs in Photoshop: he played a bunch of photos in rapid succession and played them frame by frame. So I took all his original photos and masked them onto the background (one photo for each layer), and used Photoshop's tools to make animated GIFs by playing each layer in rapid succession, hiding the previous layer when the next layer appears.
 

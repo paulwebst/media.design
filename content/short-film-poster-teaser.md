@@ -4,8 +4,9 @@ nav: Short Film Teaser
 group: other
 order: 1
 cover: looped-movie-poster.webp
+summary: "Poster, moodboard, and teaser trailer for LOOPED, a made-up horror movie about being stuck in a time loop."
 ---
-I developed a cohesive visual identity and teaser for a horror-themed time loop concept. This project involved producing a moodboard for the visual direction, a high-contrast movie poster, and a teaser trailer. Working within a single-room setting, I leaned into atmospheric lighting and tight editing to build tension and sell the film's psychological premise.
+For this one I made up a horror movie called LOOPED, about someone stuck in a time loop in a single room, and made everything you'd need to promote it: a moodboard, a poster, and a teaser trailer.
 
 ## Poster
 
@@ -25,16 +26,16 @@ film-moodboard-1.webp
 teaser-trailer.mp4
 ```
 
-## Behind the scenes: process & logic
+## How I put it together
 
-### Color palette & atmosphere
+### Colors
 
-The visual identity relies on a palette of deep blues and blacks to establish a sense of isolation, punctuated by glowing red-orange highlights. While the darker tones represent the eerie "nighttime" setting of the loop, the warmer accents symbolize the urgency and disorientation of the protagonist. These choices lean into the psychological-thriller aesthetic, aiming to capture the tension of a never-ending cycle.
+Everything is dark blue and black, so it feels like it's always the middle of the night, with a little bit of glowing red-orange to make it feel urgent. You can see that on the moodboard first, and it carries into the poster and trailer.
 
-### Poster concept & typography
+### The poster
 
-The poster design centers on a minimalist infinity symbol integrated with motifs of a clock and a door handle. Inspired by the starkness of iconic posters like The Shining, this composition emphasizes the central theme of repetition. I selected a slightly distorted, glitchy typeface to mirror the character's fracturing reality, paired with the tagline "Wake up. Forget. Repeat." to succinctly communicate the plot.
+The whole movie is about repeating the same thing forever, so I made the main image an infinity sign. Then I worked a clock and a door handle into it, since the character is stuck in time and stuck in a room. I kept the rest really simple, kind of like The Shining posters, which are mostly one image on a plain background. The title is a sliced, glitchy font, and the tagline "Wake up. Forget. Repeat." is in [my own handwriting font](../custom-font/). Also, if you read the credits, I'm in basically every role, which is pretty accurate.
 
-### Trailer production & sound design
+### The trailer
 
-For the teaser, I blended mobile-captured footage with gameplay from Phasmophobia to represent shifting planes of reality. The edit, performed across DaVinci Resolve and CapCut, utilizes quick cuts and glitch transitions to maintain a high tempo. To build dread without relying on dialogue, I layered ambient static and whispers, creating a rhythmic loop that mirrors the film's core concept of being trapped in time.
+I filmed what I could on my phone and mixed it with gameplay from Phasmophobia, a horror game, for the parts that are supposed to feel like reality is breaking. I edited it in DaVinci Resolve and CapCut, using quick cuts and glitch transitions so it never slows down. There's no dialogue, so all the creepiness comes from the sound: static and whispers that loop over and over, just like the character.

@@ -6,7 +6,7 @@ order: 3
 cover: tiles/tile-3-gbo-shirt.webp
 card_note: OL shirt contest, 2026
 subtitle: Golden Bear Orientation shirt contest, 2026
-summary: Shirt designs I entered in the 2026 Golden Bear Orientation Leader shirt contest.
+summary: "Shirt designs I entered in the 2026 Golden Bear Orientation Leader shirt contest."
 ---
 Back in August of 2026, I volunteered to be an Orientation Leader (OL) for UC Berkeley's Golden Bear Orientation (GBO). GBO is Berkeley's large-scale, multi-day welcome program that introduces thousands of incoming students to campus life. As we were doing training for this all, they opened up a t-shirt design competition where the winning shirt design would be put on one of the shirts that were a part of the OL's uniform.
 
