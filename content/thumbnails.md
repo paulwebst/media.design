@@ -66,7 +66,7 @@ A survival series I've been making since 2022, 78 episodes so far. The thumbnail
 
 ## Work for other creators
 
-Every now and then a friend or someone I know asks me to make them a thumbnail or a logo. I never get the same thing to start from. Sometimes it's a rough layout, sometimes a phone photo, and sometimes just "make this but better." My job is to work with what I'm given, ask for what's missing, and go back and forth until they're happy with it. Most of the work below was for my friend's channel, PatchyMC.
+Every now and then a friend or someone I know asks me to make them a thumbnail or a logo. I never get the same thing to start from. Sometimes it's a rough layout, sometimes a phone photo, and sometimes just "make this but better." My job is to work with what I'm given, ask for what's missing, and go back and forth until they're happy with it. Everything below was for one friend's channel.
 
 ### Survival series thumbnail (2023)
 
