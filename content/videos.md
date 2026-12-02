@@ -16,6 +16,17 @@ I edit in DaVinci Resolve on my MacBook now. Before that I used CapCut desktop (
 
 Over the years I've learned a lot about how the YouTube algorithm works: what it likes, what it pushes, and how to read my analytics. I've A/B tested my thumbnails (more on that on my [Thumbnails page](../thumbnails/)), and I'm comfortable with the lingo, like impressions, click-through rate, and retention. Since YouTube is a hobby for me, I mostly make what I want instead of what the algorithm wants, but I understand what success online looks like and what it takes. Most of this carries over to other platforms too. A lot of my Shorts were also posted on TikTok.
 
+## Intros, outro, and subscribe popup
+
+I animated all of these myself, mostly from scratch. My outro is based on an old outro by another YouTuber (jacksucksatlife), and the subscribe popup is based on the kind you see all over YouTube. I'm not very experienced with keyframing, so these took a lot of trial and error, but they're the animated pieces I reuse in almost every video. The series logos in the intros were made by other people; the animation is mine.
+
+```video grid-2
+videos/bta-intro.mp4 | My intro for the Better Than Adventure series.
+videos/brokerock-intros.mp4 | Three short logo intros I animated for BrokeRock Seasons 7 and 8.
+videos/outro.mp4 | My outro, shown keyed over gameplay the way I use it. (The handle at the bottom is my old one.)
+videos/subscribe-popup.mp4 | My subscribe and like popup, keyed over gameplay.
+```
+
 ## Videos
 
 ```youtube

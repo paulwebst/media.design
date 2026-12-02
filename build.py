@@ -67,7 +67,7 @@ def media_tag(src, prefix, alt="", cls="", lazy=True):
 # ```image wide               (or: medium, small)
 # folder/file.webp | Caption
 # ```
-# ```video
+# ```video                    (or: video grid-2  for a 2-column grid)
 # folder/file.mp4 | Caption
 # ```
 # ```loop
@@ -127,6 +127,7 @@ def render_blocks(text, prefix, slug):
                 items.append(f"<figure>{frame}{cap}</figure>")
             out = f'<div class="yt-grid {esc(opts)}">' + "".join(items) + "</div>"
         elif kind in ("video", "loop"):
+            grid = opts.startswith("grid")
             for src, cap, _ in rows(body):
                 url = f"{prefix}images/{src}"
                 if kind == "loop":
@@ -136,7 +137,9 @@ def render_blocks(text, prefix, slug):
                     pa = f' poster="{prefix}images/{poster}"' if os.path.exists(os.path.join(ROOT, "images", poster)) else ""
                     tag = f'<video src="{url}"{pa} controls playsinline preload="none"></video>'
                 c = f"<figcaption>{esc(cap)}</figcaption>" if cap else ""
-                out += f'<figure class="single video">{tag}{c}</figure>'
+                out += f'<figure class="{"" if grid else "single "}video">{tag}{c}</figure>'
+            if grid:
+                out = f'<div class="video-grid {esc(opts)}">{out}</div>'
         stash.append(out)
         return f"\n\nBLOCK{len(stash) - 1}END\n\n"
 

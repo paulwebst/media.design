@@ -64,6 +64,51 @@ A survival series I've been making since 2022, 78 episodes so far. The thumbnail
 2024-escape-room-collab.webp | YouTubers vs. My Stupid Escape Room | 2024
 ```
 
+## My asset kit
+
+A lot of my thumbnails and videos are built from a small kit of assets I've collected over the years. Some I made, and some were given to me or are just standard Minecraft assets. What I'm good at is taking those pieces and making something that looks like mine.
+
+### Renders of my skin
+
+Cutouts of my Minecraft skin in different poses, with the background removed so I can drop them into any thumbnail. The same render shows up again and again. For example, the first one here is the one in my Two Years and 1,000 Days thumbnails above.
+
+```gallery kit
+thumbnails/kit/render-1.webp
+thumbnails/kit/render-4.webp
+thumbnails/kit/render-3.webp
+thumbnails/kit/render-2.webp
+thumbnails/kit/render-5.webp
+thumbnails/kit/render-6.webp
+```
+
+### Backgrounds and effects
+
+```gallery grid-2
+thumbnails/kit/action-lines.webp | Action lines | Speed lines I use to make a thumbnail feel more intense, like in the egg thumbnail below.
+thumbnails/kit/blue-sky.webp | Clean sky | A plain Minecraft sky for when the real screenshot behind the text is too busy.
+```
+
+### Logos I work with
+
+Most of these aren't mine. They come with the series or servers I'm part of, and my job is to fit them into thumbnails and intros so everything looks consistent.
+
+```gallery kit-wide
+thumbnails/kit/bta-logo.webp | Better Than Adventure | The logo for the Better Than Adventure mod. Not mine.
+thumbnails/kit/brokerock-logo.webp | BrokeRock SMP | Made by another member and shared with everyone in the SMP. Not mine.
+thumbnails/kit/betaland-logo.webp | BetaLand Season 2 | A server logo. Not mine.
+thumbnails/kit/minecraft-logo.webp | Minecraft | The standard Minecraft logo.
+```
+
+### FD logo (mine)
+
+The Foundations SMP logo is big and wide, which is hard to fit on a thumbnail. So I pulled the letters and art from it and made a compact FD logo that works small.
+
+```gallery kit-wide
+thumbnails/kit/foundations-logo-original.webp | The original | The full Foundations SMP logo. Not mine.
+thumbnails/kit/fd-logo-badge.webp | My FD logo | Built from the original's letters and art, sized for thumbnails.
+thumbnails/kit/fd-logo.webp | Just the letters | For when the full badge is too much.
+```
+
 ## Work for other creators
 
 Every now and then a friend or someone I know asks me to make them a thumbnail or a logo. I never get the same thing to start from. Sometimes it's a rough layout, sometimes a phone photo, and sometimes just "make this but better." My job is to work with what I'm given, ask for what's missing, and go back and forth until they're happy with it. Everything below was for one friend's channel.
