@@ -1,8 +1,8 @@
 ---
 title: Digital Composition Series
 nav: Digital Composition
-group: proud
-order: 6
+group: other
+order: 2
 cover: tiles/tile-5-digital-composition.webp
 ---
 This series focuses on three distinct concepts in digital manipulation: Multiplicity, Tiny World, and Black & White composition. Using Photoshop as my primary tool, I wanted to explore different ways to warp reality and play with scale. Each piece serves as an experiment in layering and photo-compositing to create visuals that are as technical as they are surreal.

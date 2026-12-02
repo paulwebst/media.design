@@ -1,8 +1,8 @@
 ---
 title: "Genre Reimagining: Spider-Man No Way Home"
 nav: Spider-Man Poster
-group: proud
-order: 12
+group: other
+order: 5
 cover: spiderman-romantic-version-poster.webp
 ---
 I wanted to take a massive action blockbuster and see how it would look through the lens of a completely different genre. As a fan of the Marvel films, I chose to redesign the Spider-Man: No Way Home poster by shifting it into a traditional romantic drama aesthetic. This required a total change in color grading and layout to focus on the emotional weight of the characters rather than the usual high-stakes action.

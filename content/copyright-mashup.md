@@ -2,7 +2,7 @@
 title: "Copyright Mashup: Parody Project"
 nav: Parody Mashup
 group: other
-order: 6
+order: 13
 cover: monalisawithavrheadset.webp
 ---
 ## "Virtual Lisa"

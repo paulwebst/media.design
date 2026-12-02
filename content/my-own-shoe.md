@@ -2,7 +2,7 @@
 title: "Concept Design: Maximalist Footwear"
 nav: Shoe Design
 group: other
-order: 4
+order: 11
 cover_fit: contain
 cover: unreal-giraffe-shoe.webp
 ---

@@ -2,7 +2,7 @@
 title: The Seven Elements of Art
 nav: Elements of Art
 group: other
-order: 5
+order: 12
 cover: finishedlandscape1.webp
 ---
 ## Line: expressive lines

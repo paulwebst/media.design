@@ -260,7 +260,7 @@ def build_home(projects):
 <section class="wrap">
   <h2 class="section-title">Work I'm Proud Of</h2>
   <div class="cards">{grid1}</div>
-  <h2 class="section-title small">Archive <span>(older class projects)</span></h2>
+  <h2 class="section-title small">Archive <span>(mostly projects from my high school Digital Art and Graphic Design classes)</span></h2>
   <div class="cards small">{grid2}</div>
 </section>"""
     write("index.html", shell("", hero + about + work, prefix, projects))

@@ -1,8 +1,8 @@
 ---
 title: "Identity Exploration: The Logo Challenge"
 nav: Logo Challenge
-group: proud
-order: 8
+group: other
+order: 3
 cover_fit: contain
 cover: alpine-a.webp
 ---

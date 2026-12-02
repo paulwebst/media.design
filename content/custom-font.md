@@ -1,8 +1,8 @@
 ---
 title: "Typography: Personal Handwriting Font"
 nav: Handwriting Font
-group: proud
-order: 10
+group: other
+order: 6
 cover: tiles/tile-2-custom-font.webp
 ---
 I decided to build a custom typeface based entirely on my own handwriting for this passion project. I wanted a personal font I could use across my different projects to give them a unique and consistent look that is specific to me. It was a great way to dive into the technical side of typography and create a digital asset that I can actually use in my everyday work.

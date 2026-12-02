@@ -2,7 +2,7 @@
 title: Stylized Self Portrait
 nav: Self Portrait
 group: other
-order: 3
+order: 10
 cover: self-portrait.webp
 ---
 I wanted to approach this project in a way where I would end up with a timeless self portrait I can use on the contact page of this site. I ended up with what is below, made in Adobe Illustrator. I'm a big fan of Super Nintendo World at Universal Studios, so that's where the funny [?] background came from.

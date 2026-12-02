@@ -1,8 +1,8 @@
 ---
 title: Miscellaneous Posters
 nav: Posters
-group: proud
-order: 13
+group: other
+order: 4
 cover: tiles/tile-6-movie-poster.webp
 ---
 Posters are my favorite part of graphic design! I enjoy messing around and trying to create a poster I could see hung up on a wall, posted on social media, or in a movie theater.

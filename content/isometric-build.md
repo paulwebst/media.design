@@ -1,8 +1,8 @@
 ---
 title: "Digital Art: Isometric Build"
 nav: Isometric Build
-group: proud
-order: 14
+group: other
+order: 7
 cover_fit: contain
 cover: isometricbuilding-2.webp
 ---

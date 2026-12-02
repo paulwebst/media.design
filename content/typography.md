@@ -2,7 +2,7 @@
 title: "Graphic Design: Typography"
 nav: Typography
 group: other
-order: 2
+order: 9
 cover_fit: contain
 cover: paul-typography-notes.webp
 ---
