@@ -14,6 +14,8 @@ Thumbnails are how I got into graphic design in the first place. I've made every
 thumbnails-banner.webp
 ```
 
+**A note on size:** I design my thumbnails to be seen small. Most people see a thumbnail as one little rectangle in a sea of other thumbnails, not filling their whole screen, so that's how they're shown here too. Text has to be readable and the idea has to land at that size.
+
 ## Two styles, picked on purpose
 
 Through A/B testing my own thumbnails, I found my videos performed better with two different styles depending on the video:
@@ -25,7 +27,7 @@ So now I pick the style based on what the video is and what I want out of it.
 
 ## Early days (2018 to 2021)
 
-```gallery grid-2
+```gallery grid-3
 2018-spawn-a-house.webp | How To Spawn a House | 2018. Still one of my most viewed videos.
 2020-speedrun-seed.webp | Speedrun Seed | 2020. Gradient text and my skin cut out on the side.
 2020-shaders.webp | Best Shaders | 2020. A four-way split to show off different shaders.
@@ -38,7 +40,7 @@ So now I pick the style based on what the video is and what I want out of it.
 
 A survival series I've been making since 2022, 78 episodes so far. The thumbnails got simpler as it went on, ending with just a big episode number.
 
-```gallery grid-2
+```gallery grid-3
 2022-bta-ep01.webp | Episode 1 | 2022. The original series logo and episode label.
 2024-bta-ep21-steamboat.webp | Episode 21: Steamboat Willie | 2024. One of the most watched episodes in the series.
 2025-bta-ep74.webp | Episode 74 | 2025. The simple numbered style I use now.
@@ -47,7 +49,7 @@ A survival series I've been making since 2022, 78 episodes so far. The thumbnail
 
 ## Milestones and specials
 
-```gallery grid-2
+```gallery grid-3
 2024-stay-motivated.webp | My Guide to Staying Motivated | 2024
 2024-two-years.webp | Two Years | 2024
 2024-1000-days.webp | 1,000 Days | 2024
@@ -58,7 +60,7 @@ A survival series I've been making since 2022, 78 episodes so far. The thumbnail
 
 ## SMPs and collabs
 
-```gallery grid-2
+```gallery grid-3
 2025-brokerock-s7-ep01.webp | BrokeRock Season 7, Episode 1 | 2025
 2026-brokerock-s8-ep01.webp | BrokeRock Season 8, Episode 1 | 2026
 2024-escape-room-collab.webp | YouTubers vs. My Stupid Escape Room | 2024
@@ -83,7 +85,7 @@ thumbnails/kit/render-6.webp
 
 ### Backgrounds and effects
 
-```gallery grid-2
+```gallery grid-3
 thumbnails/kit/action-lines.webp | Action lines | Speed lines I use to make a thumbnail feel more intense, like in the egg thumbnail below.
 thumbnails/kit/blue-sky.webp | Clean sky | A plain Minecraft sky for when the real screenshot behind the text is too busy.
 ```
@@ -101,12 +103,12 @@ thumbnails/kit/minecraft-logo.webp | Minecraft | The standard Minecraft logo.
 
 ### FD logo (mine)
 
-The Foundations SMP logo is big and wide, which is hard to fit on a thumbnail. So I pulled the letters and art from it and made a compact FD logo that works small.
+The Foundations SMP logo is big and wide, which is hard to fit on a thumbnail. So I made a compact FD logo from it. First I pulled out just the letters, then I made a second version with the stone and golem art from the original behind them.
 
 ```gallery kit-wide
 thumbnails/kit/foundations-logo-original.webp | The original | The full Foundations SMP logo. Not mine.
-thumbnails/kit/fd-logo-badge.webp | My FD logo | Built from the original's letters and art, sized for thumbnails.
-thumbnails/kit/fd-logo.webp | Just the letters | For when the full badge is too much.
+thumbnails/kit/fd-logo.webp | FD letters (mine) | Just the F and D, pulled from the original.
+thumbnails/kit/fd-logo-badge.webp | FD badge (mine) | The letters with the original's stone and golem art behind them.
 ```
 
 ## Work for other creators
@@ -117,7 +119,7 @@ Every now and then a friend or someone I know asks me to make them a thumbnail o
 
 He sent me a rough layout with the Minecraft Survival logo in the corner and a heart where the episode number goes, two screenshots of his pyramid build, and another creator's before/after thumbnail as a reference.
 
-```gallery grid-2
+```gallery grid-3
 client-thumbnails/01-survival-layout-reference.webp | His layout | The logo and episode heart he wanted in every episode.
 client-thumbnails/04-survival-style-reference.webp | His reference | The before/after look he was going for.
 client-thumbnails/02-survival-screenshot-night.webp | Screenshot 1 | The build before.
@@ -126,7 +128,7 @@ client-thumbnails/03-survival-screenshot-day.webp | Screenshot 2 | The build aft
 
 I split the two screenshots with a diagonal line, added big BEFORE and AFTER text in red and white, kept his logo, and turned the heart into the episode number badge.
 
-```image wide
+```image medium
 client-thumbnails/05-survival-final.webp | The final thumbnail.
 ```
 
@@ -140,7 +142,7 @@ client-thumbnails/06-face-reveal-photo.webp | The photo he sent.
 
 I asked him for the timestamp where he shows up in that video, grabbed the frame where his channel is on someone's phone, and put his cutout on an orange background next to it so the reaction and the reason for it read at a glance.
 
-```image wide
+```image medium
 client-thumbnails/07-face-reveal-final.webp | The final thumbnail.
 ```
 
@@ -154,7 +156,7 @@ client-thumbnails/08-buddies-draft.webp | His draft.
 
 I kept the red U from his draft and turned it into a magnet. In the second version I carried the magnet's white tips onto the T and H too. I made both in Illustrator and Photoshop.
 
-```gallery grid-2
+```gallery grid-3
 client-thumbnails/09-buddies-v1.webp | Version 1
 client-thumbnails/10-buddies-v2.webp | Version 2 | His favorite, and mine.
 ```
@@ -175,7 +177,7 @@ client-thumbnails/12-egg-reference.webp | His reference.
 
 I posed everyone's skins around him with weapons and added speed lines to make it feel tense. Out of habit, I also added a "!" and The Buddies logo. He asked me to take those out, so the final one is cleaner. He loved it.
 
-```gallery grid-2
+```gallery grid-3
 client-thumbnails/13-egg-v1.webp | First version | With the "!" and logo I added.
 client-thumbnails/14-egg-final.webp | Final | Cleaned up after his feedback.
 ```
@@ -192,7 +194,7 @@ client-thumbnails/17-forever-their-retry.webp | His second try
 
 My take was "2 YEARS" in a hand-drawn style font with a white fill and black outline, so it pops against the busy background without covering the build. I also sent a version with boosted saturation. He liked it and planned to try that look himself.
 
-```gallery grid-2
+```gallery grid-3
 client-thumbnails/18-two-years-paul.webp | My take
 client-thumbnails/19-two-years-saturated.webp | Boosted saturation
 ```

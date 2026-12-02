@@ -216,7 +216,7 @@ def shell(title, body, prefix, projects, current="", desc=""):
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Pixelify+Sans:wght@500&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/site.css">
 </head>
-<body>
+<body class="page-{esc(current) or "home"}">
 {nav(prefix, projects, current)}
 <main>
 {body}
