@@ -8,7 +8,7 @@ cover: unreal-giraffe-shoe.webp
 summary: "The Shoeraffe: an over the top, giraffe themed shoe concept."
 subtitle: "From Graphic Design class, 2024 to 2025"
 ---
-The prompt here was to design your own shoe, and the reference we were given was a list of really unusual shoes. So instead of a normal sneaker, I went as over the top as I could.
+The prompt here was to design your own shoe. Everyone else went for something you'd actually wear, but I wanted mine to be goofy. So I went on Google looking for the craziest, funniest looking shoes I could find, and used that as my reference to go as over the top as I could.
 
 ## Final product
 
@@ -27,5 +27,5 @@ simple-giraffe-shoe.webp
 ## Reference image
 
 ```image small
-25-unusual-shoes.webp | The reference we were given. Not mine.
+25-unusual-shoes.webp | The reference I found on Google while looking for crazy shoes. Not my image.
 ```
