@@ -21,7 +21,7 @@ Over the years I've learned a lot about how the YouTube algorithm works: what it
 I animated all of these myself, mostly from scratch. My outro is based on an old outro by another YouTuber (jacksucksatlife), and the subscribe popup is based on the kind you see all over YouTube. I'm not very experienced with keyframing, so these took a lot of trial and error, but they're the animated pieces I reuse in almost every video. The series logos in the intros were made by other people; the animation is mine.
 
 ```video grid-2
-videos/bta-intro.mp4 | My intro for the Better Than Adventure series.
+videos/bta-intro.mp4 | My intro for the Better Than Adventure series, remade from the Mojang intro that plays before Minecraft trailers and when the game starts up. Getting it right meant replaying their intro over and over and matching it piece by piece.
 videos/brokerock-intros.mp4 | Three short logo intros I animated for BrokeRock Seasons 7 and 8.
 videos/outro.mp4 | My outro, shown keyed over gameplay the way I use it. (The handle at the bottom is my old one.)
 videos/subscribe-popup.mp4 | My subscribe and like popup, keyed over gameplay.
