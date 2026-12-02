@@ -151,7 +151,7 @@ a:hover { color: var(--red); }
 .subtitle a { color: var(--ink); }
 .prose > p, .prose > ul, .prose > ol, .prose > h2, .prose > h3, .prose > blockquote, .prose > table { max-width: 70ch; }
 .prose h2 { font: 28px/1.15 var(--heading); margin: 52px 0 12px; }
-.prose h3 { font-size: 19px; margin: 28px 0 6px; }
+.prose h3 { font-size: 21px; margin: 40px 0 6px; }
 .prose ul { padding-left: 22px; }
 .prose li { margin: 4px 0; }
 .prose blockquote {

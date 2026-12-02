@@ -6,13 +6,22 @@ order: 2.5
 cover: tiles/tile-7-thumbnails.webp
 card_note: 2018 to 2026
 subtitle: YouTube, 2018 to 2026
-summary: Thumbnails I've designed for my YouTube channels over the years, from loud early ones to my simpler current style.
+summary: Thumbnails I've designed for my YouTube channels and for other creators, from loud early ones to my simpler current style.
 ---
-Thumbnails are how I got into graphic design in the first place. I've made every one for my channels myself, and you can pretty much watch my style change over the years: big gradient text and arrows early on, then bold pixel-style titles, and now simple numbered thumbnails that let the build speak for itself.
+Thumbnails are how I got into graphic design in the first place. I've made every one for my channels myself, and you can pretty much watch my style change over the years: big gradient text and arrows early on, then bold pixel-style titles, and now simple numbered thumbnails that let the build speak for itself. Further down are thumbnails and a logo I made for other creators.
 
 ```image banner
 thumbnails-banner.webp
 ```
+
+## Two styles, picked on purpose
+
+Through A/B testing my own thumbnails, I found my videos performed better with two different styles depending on the video:
+
+- **Big red and white text** for big events and videos on a specific topic, like milestones, world tours, and guides. These need to grab attention and tell you what the video is about right away.
+- **Simple and minimal** for laid back let's play episodes. People watching a series already know what they're getting, so a clean shot of the build and an episode number works better than something loud.
+
+So now I pick the style based on what the video is and what I want out of it.
 
 ## Early days (2018 to 2021)
 
@@ -53,4 +62,92 @@ A survival series I've been making since 2022, 78 episodes so far. The thumbnail
 2025-brokerock-s7-ep01.webp | BrokeRock Season 7, Episode 1 | 2025
 2026-brokerock-s8-ep01.webp | BrokeRock Season 8, Episode 1 | 2026
 2024-escape-room-collab.webp | YouTubers vs. My Stupid Escape Room | 2024
+```
+
+## Work for other creators
+
+Every now and then a friend or someone I know asks me to make them a thumbnail or a logo. I never get the same thing to start from. Sometimes it's a rough layout, sometimes a phone photo, and sometimes just "make this but better." My job is to work with what I'm given, ask for what's missing, and go back and forth until they're happy with it. Most of the work below was for my friend's channel, PatchyMC.
+
+### Survival series thumbnail (2023)
+
+He sent me a rough layout with the Minecraft Survival logo in the corner and a heart where the episode number goes, two screenshots of his pyramid build, and another creator's before/after thumbnail as a reference.
+
+```gallery grid-2
+client-thumbnails/01-survival-layout-reference.webp | His layout | The logo and episode heart he wanted in every episode.
+client-thumbnails/04-survival-style-reference.webp | His reference | The before/after look he was going for.
+client-thumbnails/02-survival-screenshot-night.webp | Screenshot 1 | The build before.
+client-thumbnails/03-survival-screenshot-day.webp | Screenshot 2 | The build after.
+```
+
+I split the two screenshots with a diagonal line, added big BEFORE and AFTER text in red and white, kept his logo, and turned the heart into the episode number badge.
+
+```image wide
+client-thumbnails/05-survival-final.webp | The final thumbnail.
+```
+
+### Face reveal thumbnail (2023)
+
+For a video on his IRL channel, he talked about being shown on Fowler's Makery and Mischief, a channel with over a million subscribers. All he sent was a photo of himself and one request: remove the background and give him a white outline. Everything else was up to me.
+
+```image small
+client-thumbnails/06-face-reveal-photo.webp | The photo he sent.
+```
+
+I asked him for the timestamp where he shows up in that video, grabbed the frame where his channel is on someone's phone, and put his cutout on an orange background next to it so the reaction and the reason for it read at a glance.
+
+```image wide
+client-thumbnails/07-face-reveal-final.webp | The final thumbnail.
+```
+
+### The Buddies logo (2024)
+
+He needed a logo for The Buddies and sent me his draft with the note "make that but better."
+
+```image small
+client-thumbnails/08-buddies-draft.webp | His draft.
+```
+
+I kept the red U from his draft and turned it into a magnet. In the second version I carried the magnet's white tips onto the T and H too. I made both in Illustrator and Photoshop.
+
+```gallery grid-2
+client-thumbnails/09-buddies-v1.webp | Version 1
+client-thumbnails/10-buddies-v2.webp | Version 2 | His favorite, and mine.
+```
+
+He wanted the text blue. I'd used white because it usually reads better on thumbnails, but it's his logo, so I made blue versions and this is the one he went with.
+
+```image small
+client-thumbnails/11-buddies-final-blue.webp | The final logo.
+```
+
+### Egg video thumbnail (2025)
+
+He sent another creator's thumbnail as a reference, plus his skin and a handful of his friends' skins. The idea: him in the middle holding the egg, with everyone around him trying to take him out.
+
+```image medium
+client-thumbnails/12-egg-reference.webp | His reference.
+```
+
+I posed everyone's skins around him with weapons and added speed lines to make it feel tense. Out of habit, I also added a "!" and The Buddies logo. He asked me to take those out, so the final one is cleaner. He loved it.
+
+```gallery grid-2
+client-thumbnails/13-egg-v1.webp | First version | With the "!" and logo I added.
+client-thumbnails/14-egg-final.webp | Final | Cleaned up after his feedback.
+```
+
+### 2 Years thumbnail (2025)
+
+This time he had already posted a thumbnail and wanted it "just better," maybe with a hand-drawn style font. He also tried another version on his own.
+
+```gallery grid-3
+client-thumbnails/15-forever-original.webp | His original
+client-thumbnails/16-forever-screenshot.webp | The screenshot he sent
+client-thumbnails/17-forever-their-retry.webp | His second try
+```
+
+My take was "2 YEARS" in a hand-drawn style font with a white fill and black outline, so it pops against the busy background without covering the build. I also sent a version with boosted saturation. He liked it and planned to try that look himself.
+
+```gallery grid-2
+client-thumbnails/18-two-years-paul.webp | My take
+client-thumbnails/19-two-years-saturated.webp | Boosted saturation
 ```

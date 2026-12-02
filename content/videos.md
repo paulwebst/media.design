@@ -12,6 +12,10 @@ I've been making YouTube videos for almost 10 years, mostly Minecraft. Every vid
 
 I edit in DaVinci Resolve on my MacBook now. Before that I used CapCut desktop (the smoothest tool I've found for captioning Shorts), and before that Shotcut.
 
+## What I've learned about the algorithm
+
+Over the years I've learned a lot about how the YouTube algorithm works: what it likes, what it pushes, and how to read my analytics. I've A/B tested my thumbnails (more on that on my [Thumbnails page](../thumbnails/)), and I'm comfortable with the lingo, like impressions, click-through rate, and retention. Since YouTube is a hobby for me, I mostly make what I want instead of what the algorithm wants, but I understand what success online looks like and what it takes. Most of this carries over to other platforms too. A lot of my Shorts were also posted on TikTok.
+
 ## Videos
 
 ```youtube
