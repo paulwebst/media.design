@@ -6,8 +6,9 @@ order: 3
 cover_fit: contain
 cover: alpine-a.webp
 summary: "21+ logos from the Daily Logo Challenge, from a rocketship company to a parody news network."
+subtitle: "Side project from Graphic Design class, 2024 to 2025"
 ---
-The Daily Logo Challenge gives you a new logo prompt every day. Doing one a day on top of school wasn't happening, so I did one or two a week instead and took my time with them. I ended up with 21+ logos, and these are the ones I still like. Most of them start the same way: pick a made-up company name that fits the prompt, then find one letter or shape I can turn into the idea.
+My Graphic Design teacher put me onto the Daily Logo Challenge, which gives you a new logo prompt every day. Doing one a day on top of school wasn't happening, so I did one or two a week instead and took my time with them. I ended up with 21+ logos, and these are the ones I still like. Most of them start the same way: pick a made-up company name that fits the prompt, then find one letter or shape I can turn into the idea.
 
 ## Rocketship logo
 

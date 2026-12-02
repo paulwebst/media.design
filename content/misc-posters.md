@@ -5,6 +5,7 @@ group: other
 order: 4
 cover: tiles/tile-6-movie-poster.webp
 summary: "Assorted posters: a Ready Player One redesign, a digital access poster, movie spoofs, and a CS class poster."
+subtitle: "From Graphic Design class, 2024 to 2025"
 ---
 Posters are my favorite part of graphic design! I enjoy messing around and trying to create a poster I could see hung up on a wall, posted on social media, or in a movie theater.
 

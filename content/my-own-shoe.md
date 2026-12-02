@@ -6,6 +6,7 @@ order: 11
 cover_fit: contain
 cover: unreal-giraffe-shoe.webp
 summary: "The Shoeraffe: an over the top, giraffe themed shoe concept."
+subtitle: "From Graphic Design class, 2024 to 2025"
 ---
 The prompt here was to design your own shoe, and the reference we were given was a list of really unusual shoes. So instead of a normal sneaker, I went as over the top as I could.
 

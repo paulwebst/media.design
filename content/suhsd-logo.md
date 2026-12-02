@@ -5,8 +5,8 @@ group: proud
 order: 7
 cover: tiles/tile-4-suhsd-logo.webp
 card_note: Concept sent to the district
-subtitle: Concept logo for my school district, Graphic Design class, 2024 to 2025
 summary: "A concept redesign of the Salinas Union High School District logo. My teacher sent it to the district, and their new logo ended up looking a lot like it."
+subtitle: "From Graphic Design class, 2024 to 2025"
 ---
 This was a concept redesign of my own school district's logo for my Graphic Design class. We were given the district's colors and the general direction they wanted, which was to simplify, plus a few early drafts (which are lost now).
 

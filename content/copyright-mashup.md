@@ -5,6 +5,7 @@ group: other
 order: 13
 cover: monalisawithavrheadset.webp
 summary: "Virtual Lisa: the Mona Lisa in a VR headset, taking a selfie of her avatar."
+subtitle: "From Digital Art class, 2021 to 2022"
 ---
 ## "Virtual Lisa"
 

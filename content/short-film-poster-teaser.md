@@ -5,6 +5,7 @@ group: other
 order: 1
 cover: looped-movie-poster.webp
 summary: "Poster, moodboard, and teaser trailer for LOOPED, a made-up horror movie about being stuck in a time loop."
+subtitle: "From Graphic Design class, 2024 to 2025"
 ---
 For this one I made up a horror movie called LOOPED, about someone stuck in a time loop in a single room, and made everything you'd need to promote it: a moodboard, a poster, and a teaser trailer.
 

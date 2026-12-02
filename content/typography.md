@@ -6,6 +6,7 @@ order: 9
 cover_fit: contain
 cover: paul-typography-notes.webp
 summary: "Type anatomy notes, a type safari, and a page about Comic Sans I made with a friend."
+subtitle: "From Graphic Design class, 2024 to 2025"
 ---
 For this unit in Graphic Design, we learned the parts of a typeface and the different type families, then went looking for type out in the real world.
 

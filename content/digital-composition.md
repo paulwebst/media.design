@@ -5,8 +5,9 @@ group: other
 order: 2
 cover: tiles/tile-5-digital-composition.webp
 summary: "Three Photoshop projects: me in one photo six times, a tiny me running around my laptop, and black and white travel photos."
+subtitle: "From Graphic Design class, 2024 to 2025"
 ---
-Three Photoshop projects from my Digital Art class, each with its own prompt: Multiplicity (put yourself in one photo multiple times), Tiny World (play with scale), and Black & White. All of them are about the same skill really, which is cutting things out of photos and blending them back in so you can't tell.
+Three Photoshop projects, each with its own prompt: Multiplicity (put yourself in one photo multiple times), Tiny World (play with scale), and Black & White. All of them are about the same skill really, which is cutting things out of photos and blending them back in so you can't tell.
 
 ## Multiplicity
 

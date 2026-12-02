@@ -4,8 +4,8 @@ nav: Doctor Strange Poster
 group: proud
 order: 9
 cover: doctor-strange-horror-poster.webp
-subtitle: Movie poster redesign, Graphic Design class
 summary: "A horror movie take on the Doctor Strange in the Multiverse of Madness poster, built around one silhouette in a hallway."
+subtitle: "From Digital Art class, 2021 to 2022"
 ---
 The prompt was to take a real movie poster and redo it in a different genre. Multiverse of Madness was already the closest thing Marvel had made to a horror movie (it's directed by Sam Raimi), but the official posters still look like every other Marvel poster: red, busy, and covered in magic effects. So I went full horror with it.
 

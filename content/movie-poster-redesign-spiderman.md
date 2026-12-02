@@ -5,6 +5,7 @@ group: other
 order: 5
 cover: spiderman-romantic-version-poster.webp
 summary: "Spider-Man No Way Home redone as a romantic comedy poster."
+subtitle: "From Digital Art class, 2021 to 2022"
 ---
 Same prompt as my [Doctor Strange poster](../movie-poster-redesign-doctor-strange/): take a real movie poster and redo it in a different genre. I went the opposite direction this time and turned No Way Home, a huge action movie, into a rom-com.
 

@@ -5,6 +5,7 @@ group: other
 order: 14
 cover: flowingpattern.webp
 summary: "Five kinds of patterns made from things I found on Google Street View and Google Earth, inspired by Jenny Odell."
+subtitle: "From Digital Art class, 2021 to 2022"
 ---
 This project was based off Jenny Odell's work. Jenny Odell's artwork explores the idea of freedom and creativity in the modern age. In our modern age, we are able to explore the world simply using a website, we can go anywhere and use these pictures of anywhere for anything our creative minds come up with. The program used to create this artwork was Adobe Photoshop 2022. All the source pictures come from Google Street View and Google Earth, not me. Using this project, I refined my object selection skills. I had to use the selection tools to select my object, and remove everything else except the object from the picture. The most difficult part of this project was creating the patterns using cut-out objects, as I had to carefully choose objects I knew would make a good specific pattern. I am most proud of the flowing pattern in this project, as I think it truly looks flowing, something I struggled with making once before.
 

@@ -5,6 +5,7 @@ group: other
 order: 6
 cover: tiles/tile-2-custom-font.webp
 summary: "A font made from my own handwriting, all caps, that I use in my own projects."
+subtitle: "Personal project, made on my own time"
 ---
 I turned my own handwriting into a real font I can type with. I wanted something that's mine, so anything I make with it automatically looks like me.
 

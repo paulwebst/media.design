@@ -4,7 +4,8 @@ nav: Elements of Art
 group: other
 order: 12
 cover: finishedlandscape1.webp
-summary: "Digital Art class projects on the elements of art: lines, color, shape, a one-hue landscape painting, and more."
+summary: "Projects on the elements of art: lines, color, shape, a one-hue landscape painting, and more."
+subtitle: "From Digital Art class, 2021 to 2022"
 ---
 ## Line: expressive lines
 

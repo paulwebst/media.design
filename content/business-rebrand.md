@@ -5,6 +5,7 @@ group: proud
 order: 4
 cover: 09-core-i7-redesign.webp
 summary: "A playful, sci-fi Intel rebrand: an ambigram logo that reads the same upside down, plus a new Core i7 sticker."
+subtitle: "From Graphic Design class, 2024 to 2025"
 ---
 ## Logos
 
