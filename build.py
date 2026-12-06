@@ -213,7 +213,7 @@ def shell(title, body, prefix, projects, current="", desc=""):
 <link rel="icon" href="{prefix}assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital@0;1&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/site.css">
 </head>
 <body class="page-{esc(current) or "home"}">
@@ -246,7 +246,7 @@ def build_home(projects):
     hero = f"""
 <section class="hero">
   <div class="hero-inner">
-    {media_tag("home/home-collage-overlay.webp", prefix, "Paul Webster: a collage of my design work, photos, and YouTube thumbnails", "hero-art", lazy=False)}
+    {media_tag("home/home-collage-quiet.webp", prefix, "Paul Webster: a collage of my design work, photos, and YouTube thumbnails", "hero-art", lazy=False)}
   </div>
 </section>"""
     about = f"""
