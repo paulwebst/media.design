@@ -213,7 +213,7 @@ def shell(title, body, prefix, projects, current="", desc=""):
 <link rel="icon" href="{prefix}assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700&family=Lilita+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/site.css">
 </head>
 <body class="page-{esc(current) or "home"}">
@@ -239,7 +239,7 @@ def card(p, prefix):
 
 
 def band(title_lines, sub, small, art, prefix, alt, tag="h1"):
-    title = "<br>".join((f'<span class="red">{esc(t)}</span>' if i == len(title_lines) - 1 and len(title_lines) > 1 else esc(t)) for i, t in enumerate(title_lines))
+    title = "<br>".join(esc(t) for t in title_lines)
     small_html = f'<p class="band-small">{esc(small)}</p>' if small else ""
     sub_html = f'<p class="band-sub">{sub}</p>' if sub else ""
     return f"""

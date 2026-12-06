@@ -83,12 +83,11 @@ a:hover { color: var(--text); }
 }
 .band-title {
   margin: 0; color: #fff;
-  font: 900 clamp(46px, 5.8vw, 80px)/.98 "Nunito Sans", var(--sans);
-  text-transform: uppercase; letter-spacing: 0;
+  font: 400 clamp(50px, 6.2vw, 86px)/1 "Lilita One", var(--sans);
+  text-transform: uppercase; letter-spacing: 1px;
   -webkit-text-stroke: 14px #111; paint-order: stroke fill;
   text-shadow: 7px 9px 0 #111;
 }
-.band-title .red { color: #e8252b; }
 .band-sub { margin: 18px 0 0; color: #fff; font: italic 400 20px/1.4 var(--serif); }
 .band-small { margin: 6px 0 0; color: #e1f0f4; font: 700 16px/1.4 var(--sans); }
 .band-art img { display: block; width: 100%; height: auto; }
