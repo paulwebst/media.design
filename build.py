@@ -169,14 +169,14 @@ def nav(prefix, projects, current=""):
     return f"""
 <header class="top">
   <a class="brand" href="{prefix}">
-    <span class="brand-name">Paul Webster</span>
-    <span class="brand-tag">design + media</span>
+    <span class="brand-name">Paul's Design &amp; Media Portfolio</span>
   </a>
   <nav>
+    <a href="{prefix}">Home</a>
     {group("proud", "Work I'm Proud Of")}
     {group("other", "Archive")}
     <a href="{prefix}contact/">Contact</a>
-    <a class="codelink" href="{esc(SITE["code_site"])}">Code &#8599;</a>
+    <a class="codelink" href="{esc(SITE["code_site"])}">Code</a>
   </nav>
 </header>"""
 
@@ -213,7 +213,7 @@ def shell(title, body, prefix, projects, current="", desc=""):
 <link rel="icon" href="{prefix}assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Pixelify+Sans:wght@500&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital@0;1&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/site.css">
 </head>
 <body class="page-{esc(current) or "home"}">
