@@ -83,11 +83,12 @@ a:hover { color: var(--text); }
 }
 .band-title {
   margin: 0; color: #fff;
-  font: 900 clamp(40px, 5.4vw, 70px)/1.02 "Nunito Sans", var(--sans);
-  text-transform: uppercase; letter-spacing: .5px;
-  -webkit-text-stroke: 7px #111; paint-order: stroke fill;
-  text-shadow: 6px 7px 0 #14465a;
+  font: 900 clamp(46px, 5.8vw, 80px)/.98 "Nunito Sans", var(--sans);
+  text-transform: uppercase; letter-spacing: 0;
+  -webkit-text-stroke: 14px #111; paint-order: stroke fill;
+  text-shadow: 7px 9px 0 #111;
 }
+.band-title .red { color: #e8252b; }
 .band-sub { margin: 18px 0 0; color: #fff; font: italic 400 20px/1.4 var(--serif); }
 .band-small { margin: 6px 0 0; color: #e1f0f4; font: 700 16px/1.4 var(--sans); }
 .band-art img { display: block; width: 100%; height: auto; }
@@ -254,7 +255,7 @@ iframe.embed { width: 100%; max-width: var(--col); margin-left: auto !important;
 @media (max-width: 760px) {
   .band { margin-top: 22px; }
   .band-inner { grid-template-columns: 1fr; gap: 24px; padding: 30px 20px 26px; text-align: center; }
-  .band-title { -webkit-text-stroke-width: 6px; text-shadow: 4px 5px 0 #14465a; }
+  .band-title { -webkit-text-stroke-width: 9px; text-shadow: 4px 6px 0 #111; }
   .band-sub { font-size: 18px; margin-top: 12px; }
   .contact { grid-template-columns: 1fr; gap: 26px; }
   .contact-photo { max-width: 260px; margin: 0 auto; }

@@ -239,7 +239,7 @@ def card(p, prefix):
 
 
 def band(title_lines, sub, small, art, prefix, alt, tag="h1"):
-    title = "<br>".join(esc(t) for t in title_lines)
+    title = "<br>".join((f'<span class="red">{esc(t)}</span>' if i == len(title_lines) - 1 and len(title_lines) > 1 else esc(t)) for i, t in enumerate(title_lines))
     small_html = f'<p class="band-small">{esc(small)}</p>' if small else ""
     sub_html = f'<p class="band-sub">{sub}</p>' if sub else ""
     return f"""
