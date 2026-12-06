@@ -169,14 +169,14 @@ def nav(prefix, projects, current=""):
     return f"""
 <header class="top">
   <a class="brand" href="{prefix}">
-    <span class="brand-name">Paul Webster</span>
-    <span class="brand-tag">design + media</span>
+    <span class="brand-name">Paul's Design &amp; Media Portfolio</span>
   </a>
   <nav>
+    <a href="{prefix}">Home</a>
     {group("proud", "Work I'm Proud Of")}
     {group("other", "Archive")}
     <a href="{prefix}contact/">Contact</a>
-    <a class="codelink" href="{esc(SITE["code_site"])}">Code &#8599;</a>
+    <a class="codelink" href="{esc(SITE["code_site"])}">Code</a>
   </nav>
 </header>"""
 
@@ -213,7 +213,7 @@ def shell(title, body, prefix, projects, current="", desc=""):
 <link rel="icon" href="{prefix}assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Pixelify+Sans:wght@500&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700&family=Lilita+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/site.css">
 </head>
 <body class="page-{esc(current) or "home"}">
@@ -238,17 +238,31 @@ def card(p, prefix):
     return f'<a class="card" href="{prefix}{p["slug"]}/"><span class="card-img{fit}">{img}</span><span class="card-title">{esc(p["title"])}</span>{sub}</a>'
 
 
+def band(title_lines, sub, small, art, prefix, alt, tag="h1"):
+    title = "<br>".join(esc(t) for t in title_lines)
+    small_html = f'<p class="band-small">{esc(small)}</p>' if small else ""
+    sub_html = f'<p class="band-sub">{sub}</p>' if sub else ""
+    return f"""
+<section class="band">
+  <div class="band-inner">
+    <div class="band-text">
+      <{tag} class="band-title">{title}</{tag}>
+      {sub_html}
+      {small_html}
+    </div>
+    <div class="band-art">{media_tag(art, prefix, alt, "", lazy=False)}</div>
+  </div>
+</section>"""
+
+
 def build_home(projects):
     prefix = ""
     home = load_page(os.path.join(ROOT, "content", "_home.md"))
     proud = [p for p in projects if p.get("group") == "proud"]
     other = [p for p in projects if p.get("group") == "other"]
-    hero = f"""
-<section class="hero">
-  <div class="hero-inner">
-    {media_tag("home/home-collage-overlay.webp", prefix, "Paul Webster: a collage of my design work, photos, and YouTube thumbnails", "hero-art", lazy=False)}
-  </div>
-</section>"""
+    hero = band(["Paul", "Webster"], "Design, video &amp; photos", "CS @ Berkeley",
+                "home/home-band-tiles.webp", prefix,
+                "A grid of my work: a photo composite, YouTube thumbnails, logos, posters, and photos", tag="p")
     about = f"""
 <section class="about wrap">
   <a class="about-flyer" href="intro-flyer/">{media_tag("intro-flyer/01-meet-paul-intro-flyer.webp", prefix, "My intro flyer")}</a>
@@ -280,10 +294,15 @@ def build_project(p, projects, order):
     if next_p:
         pager += f'<a href="{prefix}{next_p["slug"]}/">{esc(nav_label(next_p))} &rarr;</a>'
     pager += "</nav>"
-    body = f"""
+    top = ""
+    head = f'<h1>{esc(p["title"])}</h1>\n  {sub}'
+    if p.get("band"):
+        top = band(p.get("band_title", p["title"]).split("|"), p.get("subtitle", ""), "",
+                   p["band"], prefix, p.get("band_alt", p["title"]))
+        head = ""
+    body = top + f"""
 <article class="project wrap">
-  <h1>{esc(p["title"])}</h1>
-  {sub}
+  {head}
   <div class="prose">{render_blocks(p["body"], prefix, p["slug"])}</div>
   {pager}
 </article>"""

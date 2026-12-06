@@ -103,4 +103,4 @@ slide-31.webp
 
 Our full entry, including the pitch video, is still up on F4I's public gallery:
 
-<a class="button" href="https://foundation4innovation.awardsplatform.com/gallery/KOrraOdG/VgeonQJN" target="_blank" rel="noopener">See our full entry on F4I &#8599;</a>
+<a class="button" href="https://foundation4innovation.awardsplatform.com/gallery/KOrraOdG/VgeonQJN" target="_blank" rel="noopener">See our full entry on F4I</a>

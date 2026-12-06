@@ -4,11 +4,11 @@ nav: Videos
 group: proud
 order: 1.5
 cover: tiles/tile-8-videos.webp
-card_note: 9 years on YouTube
+card_note: 9+ years on YouTube
 subtitle: My YouTube channel, since 2017
 summary: "Videos I've edited for my YouTube channel, from collabs and channel specials to Shorts."
 ---
-I've been making YouTube videos for 9 years, mostly Minecraft. Every video has jump cuts, transitions, and my own like/subscribe popup and outro. My newer videos are pretty laid back and minimally edited on purpose, since I think less is more, but I keep a consistent look across them. My older Shorts and collabs are where I put in more editing.
+I've been making YouTube videos for 9+ years, mostly Minecraft. Every video has jump cuts, transitions, and my own like/subscribe popup and outro. My newer videos are pretty laid back and minimally edited on purpose, since I think less is more, but I keep a consistent look across them. My older Shorts and collabs are where I put in more editing.
 
 I edit in DaVinci Resolve on my MacBook now. Before that I used CapCut desktop (the smoothest tool I've found for captioning Shorts), and before that Shotcut.
 

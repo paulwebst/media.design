@@ -36,4 +36,4 @@ comic-sans-page.webp | The top of our Comic Sans page.
 
 <iframe class="embed" src="https://new.express.adobe.com/webpage/Zz014wmRPSOIo" title="Comic Sans page by Paul Webster and a friend" loading="lazy"></iframe>
 
-<a class="button" href="https://new.express.adobe.com/webpage/Zz014wmRPSOIo" target="_blank" rel="noopener">Open our Comic Sans page &#8599;</a>
+<a class="button" href="https://new.express.adobe.com/webpage/Zz014wmRPSOIo" target="_blank" rel="noopener">Open our Comic Sans page</a>
