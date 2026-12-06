@@ -173,7 +173,7 @@ def nav(prefix, projects, current=""):
   </a>
   <nav>
     <a href="{prefix}">Home</a>
-    {group("proud", "Work I'm Proud Of")}
+    {group("proud", "Featured")}
     {group("other", "Archive")}
     <a href="{prefix}contact/">Contact</a>
     <a class="codelink" href="{esc(SITE["code_site"])}">Code</a>
