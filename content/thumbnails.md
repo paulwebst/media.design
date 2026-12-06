@@ -6,13 +6,12 @@ order: 2.5
 cover: tiles/tile-7-thumbnails.webp
 card_note: 2018 to 2026
 subtitle: My YouTube channel, 2018 to 2026
+band: thumbnails/thumbnails-band-tiles.webp
+band_title: YouTube|Thumbnails
+band_alt: Eight of my YouTube thumbnails from 2018 to 2026
 summary: "Thumbnails I've designed for my YouTube channels and for other creators, from loud early ones to my simpler current style."
 ---
 Thumbnails are how I got into graphic design in the first place. I've made every one for my channels myself, and you can pretty much watch my style change over the years: big gradient text and arrows early on, then bold pixel-style titles, and now simple numbered thumbnails that let the build speak for itself. Further down are thumbnails and a logo I made for other creators.
-
-```image banner
-thumbnails-banner.webp
-```
 
 **A note on size:** I design my thumbnails to be seen small. Most people see a thumbnail as one little rectangle in a sea of other thumbnails, not filling their whole screen, so that's how they're shown here too. Text has to be readable and the idea has to land at that size.
 
