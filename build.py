@@ -246,7 +246,7 @@ def build_home(projects):
     hero = f"""
 <section class="hero">
   <div class="hero-inner">
-    {media_tag("home/home-collage-quiet.webp", prefix, "Paul Webster: a collage of my design work, photos, and YouTube thumbnails", "hero-art", lazy=False)}
+    {media_tag("home/home-banner-stripe.webp", prefix, "Paul Webster: a collage of my design work, photos, and YouTube thumbnails", "hero-art", lazy=False)}
   </div>
 </section>"""
     about = f"""
